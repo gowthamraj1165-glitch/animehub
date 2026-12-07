@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: dark; }
+html { scroll-behavior: smooth; }
+
+body {
+  @apply bg-void font-sans text-mist antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+::selection { background: #ECEAE5; color: #0A0A0B; }
+
+* { scrollbar-width: thin; scrollbar-color: #2a2a2f transparent; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition-duration: 0.01ms !important; }
+}
